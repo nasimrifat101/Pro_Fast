@@ -20,7 +20,7 @@ const BenefitCard = ({benefits}) => {
 
           {/* Right text */}
           <div className="flex-1">
-            <h3 className="text-xl font-bold mb-1 urbanist mb-4">{item.title}</h3>
+            <h3 className="text-xl font-bold urbanist mb-4">{item.title}</h3>
             <p className="text-sm text-gray-600">{item.description}</p>
           </div>
         </div>
