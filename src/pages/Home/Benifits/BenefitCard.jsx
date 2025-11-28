@@ -16,7 +16,7 @@ const BenefitCard = ({benefits}) => {
           />
 
           {/* Vertical Divider */}
-          <div className="border-l border-gray-400 h-16 mx-4 hidden md:block"></div>
+          <div className="border-l border-gray-400 h-16 mx-5 hidden md:block"></div>
 
           {/* Right text */}
           <div className="flex-1">
