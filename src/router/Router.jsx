@@ -1,7 +1,8 @@
 import { createBrowserRouter } from "react-router";
-import { RouterProvider } from "react-router/dom";
 import RootLay from "../Layouts/RootLay";
 import Home from "../pages/Home/home/home";
+import AuthLay from "../Layouts/AuthLay";
+import Login from "../pages/Auth/Login/Login";
 
 export const router = createBrowserRouter([
   {
@@ -12,6 +13,17 @@ export const router = createBrowserRouter([
        index: true,
        Component: Home
       },
+      
     ],
   },
+  {
+        path: "/",
+        Component: AuthLay,
+        children:[
+          {
+            path: "login",
+            Component: Login
+          }
+        ]
+      }
 ]);
